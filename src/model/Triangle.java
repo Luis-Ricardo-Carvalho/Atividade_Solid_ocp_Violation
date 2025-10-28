@@ -21,4 +21,9 @@ public class Triangle implements Shape{
     public double calculateArea() {
         return (base * height) / 2;
     }
+
+    @Override
+    public String getDescription() {
+        return String.format("Triângulo b: %.2f a: %.2f", base, height);
+    }
 }

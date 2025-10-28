@@ -5,17 +5,15 @@ import java.util.List;
 
 public class AreaCalculator {
 
-	private List<String> areas = new ArrayList<String>();
+    private List<String> areas = new ArrayList<>();
 
-	public double calculateArea(Shape shape) {
-		
-		shape.calculateArea();
-		
-        return shape.calculateArea();
-        
+    public double calculateArea(Shape shape) {
+        double area = shape.calculateArea();
+        areas.add(String.format("%s = %.2f", shape.getDescription(), area));
+        return area;
     }
-	
-	public List<String> getAreas() {
-		return new ArrayList<String>(areas);
-	}
+
+    public List<String> getAreas() {
+        return new ArrayList<>(areas);
+    }
 }

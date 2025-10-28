@@ -15,4 +15,9 @@ public class Square implements Shape{
     public double calculateArea() {
         return side * side;
     }
+
+    @Override
+    public String getDescription() {
+        return String.format("Quadrado l: %.2f", side);
+    }
 }

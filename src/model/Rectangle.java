@@ -21,4 +21,9 @@ public class Rectangle implements Shape{
     public double calculateArea() {
         return width * height;
     }
+
+    @Override
+    public String getDescription() {
+        return String.format("Retângulo l: %.2f a: %.2f", width, height);
+    }
 }
